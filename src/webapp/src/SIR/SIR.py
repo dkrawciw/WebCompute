@@ -2,6 +2,20 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 class SIR:
+    """
+    # Susceptible Infected Recovered (SIR)
+
+    Model to store parameters and simulate SIR models.
+
+    ## Parameters:
+    * S0: float - Initial Susceptible population
+    * I0: float - Initial Infected population
+    * R0: float - Initial Recovered population
+    * beta: float - Transmition rate between susceptible and infected population
+    * gamma: float - Recovery Rate for infected population
+
+    """
+
     def __init__(self, S0: float = 100,
                  I0: float = 1, R0: float = 0,
                  beta: float = 0.05, gamma: float = 0.05, 
